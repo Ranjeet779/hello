@@ -1,1 +1,1 @@
-initial
+content for directory-2 file2 (feature2)
